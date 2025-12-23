@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>A Wish from Afar</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<audio id="bgm" loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/08/02/audio_884fe92c21.mp3" type="audio/mpeg">
+</audio>
+
+<div id="ui-layer">
+<div id="intro-text" class="center-text">
+<div id="line-1" class="text-line">I know things aren't perfect right now...</div>
+<div id="line-2" class="text-line hidden">And I want to respect your space.</div>
+<div id="line-3" class="text-line hidden">But I couldn't let today pass without a wish.</div>
+<button id="light-btn" class="hidden" onclick="lightLantern()">Light the Candle</button>
+</div>
+
+<div id="final-message" class="hidden">
+<h1>Happy Birthday, Khushi.</h1>
+<p>Even from a distance, I'm always cheering for you.</p>
+<p class="sub">May your year be brighter than this night.</p>
+</div>
+</div>
+
+<canvas id="glCanvas"></canvas>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
